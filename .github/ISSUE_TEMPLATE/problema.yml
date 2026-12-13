@@ -1,0 +1,33 @@
+name: Reportar un problema / Report a problem
+description: Algo no funciona o un resultado parece incorrecto. Something does not work or a result looks wrong.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Este reporte es público.** Nunca incluya nombres, fotos ni datos que identifiquen a un paciente.
+        **This report is public.** Never include names, photos or data that could identify a patient.
+  - type: input
+    id: calculadora
+    attributes:
+      label: Calculadora / Calculator
+      placeholder: "p. ej. Baveno VIII, MELD 3.0, Glasgow-Blatchford"
+    validations:
+      required: true
+  - type: textarea
+    id: que-paso
+    attributes:
+      label: ¿Qué pasó? / What happened?
+      description: Valores ingresados (sin datos del paciente), resultado obtenido y resultado esperado con su referencia. Values entered (no patient data), result obtained and expected result with its reference.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión de GastroPro y de iOS / GastroPro and iOS version
+      placeholder: "Ajustes → Acerca de. p. ej. GastroPro 1.0, iOS 18.2"
+  - type: dropdown
+    id: dispositivo
+    attributes:
+      label: Dispositivo / Device
+      options: [iPhone, iPad, Apple Watch]

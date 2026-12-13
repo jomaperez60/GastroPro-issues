@@ -1,11 +1,68 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <meta http-equiv="refresh" content="0; url=privacy-policy.html" />
-  <title>GastroPro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GastroPro – Soporte / Support</title>
+  <style>
+    :root { --accent:#2563eb; --bg:#f8fafc; --card:#fff; --text:#1e293b; --muted:#64748b; --border:#e2e8f0; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; padding:24px 16px 64px; }
+    .container { max-width:780px; margin:0 auto; }
+    header { text-align:center; padding:40px 0 24px; }
+    .logo { font-size:2.2rem; font-weight:700; color:var(--accent); }
+    .tagline { color:var(--muted); font-size:.95rem; margin-top:4px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:24px 28px; margin-bottom:18px; }
+    h2 { font-size:.8rem; text-transform:uppercase; letter-spacing:.04em; color:var(--accent); margin-bottom:10px; }
+    p, li { margin-bottom:8px; }
+    ul { padding-left:20px; }
+    a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+    .warn { background:#fef3c7; border-color:#fcd34d; }
+    footer { text-align:center; color:var(--muted); font-size:.82rem; padding-top:24px; }
+  </style>
 </head>
 <body>
-  <p><a href="privacy-policy.html">Privacy Policy / Política de Privacidad</a></p>
+<div class="container">
+  <header>
+    <div class="logo">GastroPro</div>
+    <div class="tagline">Calculadora médica para gastroenterología · Medical calculator for gastroenterology</div>
+  </header>
+
+  <div class="card">
+    <h2>Soporte</h2>
+    <p>GastroPro es una herramienta de consulta para profesionales de la salud: calculadoras y clasificaciones de hepatología, endoscopía, hemorragia digestiva, páncreas, enfermedad inflamatoria intestinal y neurogastroenterología, cada una con su referencia bibliográfica.</p>
+    <ul>
+      <li><a href="https://github.com/jomaperez60/GastroPro-issues/issues/new/choose">Reportar un problema o sugerir una mejora</a> (requiere una cuenta gratuita de GitHub)</li>
+      <li>Correo: <a href="mailto:jmsuazob@gmail.com?subject=GastroPro">jmsuazob@gmail.com</a></li>
+      <li><a href="privacy-policy.html">Política de privacidad</a></li>
+    </ul>
+  </div>
+
+  <div class="card warn">
+    <h2>Importante / Important</h2>
+    <p>Los reportes en GitHub son <strong>públicos</strong>: nunca incluya nombres, fotos ni datos que identifiquen a un paciente.</p>
+    <p>Reports on GitHub are <strong>public</strong>: never include names, photos or any data that could identify a patient.</p>
+  </div>
+
+  <div class="card">
+    <h2>Preguntas frecuentes</h2>
+    <p><strong>¿La interpretación con IA es obligatoria?</strong> No. Es opcional y usa su propia clave de API del proveedor que elija (o Apple Intelligence, que funciona en el dispositivo). La app pide permiso antes de enviar valores a un proveedor externo.</p>
+    <p><strong>¿Sustituye el juicio clínico?</strong> No. Los resultados son de referencia y deben interpretarse por un profesional en el contexto de cada paciente.</p>
+    <p><strong>¿Dónde se guardan mis datos?</strong> Solo en su dispositivo. GastroPro no tiene servidores ni recopila datos.</p>
+  </div>
+
+  <div class="card">
+    <h2>Support (English)</h2>
+    <p>GastroPro is a clinical reference tool for healthcare professionals. Each calculator cites its source publication.</p>
+    <ul>
+      <li><a href="https://github.com/jomaperez60/GastroPro-issues/issues/new/choose">Report a problem or suggest an improvement</a> (free GitHub account required)</li>
+      <li>Email: <a href="mailto:jmsuazob@gmail.com?subject=GastroPro">jmsuazob@gmail.com</a></li>
+      <li><a href="privacy-policy.html">Privacy policy</a></li>
+    </ul>
+    <p>The optional AI interpretation uses your own API key for the provider you choose (or on-device Apple Intelligence), and the app asks for permission before sending values to an external provider. Results are for reference and do not replace clinical judgment.</p>
+  </div>
+
+  <footer>&copy; 2026 Jorge Suazo Barahona · GastroPro</footer>
+</div>
 </body>
 </html>

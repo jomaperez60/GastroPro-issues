@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Correo al desarrollador / Email the developer
+    url: mailto:jmsuazob@gmail.com?subject=GastroPro
+    about: Para consultas privadas. For private questions.
+  - name: Política de privacidad / Privacy policy
+    url: https://jomaperez60.github.io/GastroPro-issues/privacy-policy.html
+    about: Cómo trata GastroPro los datos. How GastroPro handles data.

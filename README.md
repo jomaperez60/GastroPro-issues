@@ -1,7 +1,7 @@
 # GastroPro – soporte / support
 
 Repositorio público de soporte de **GastroPro**, la app de calculadoras médicas
-de gastroenterología para iOS (antes «gastrocalc» / «SuazoCalc»).
+de gastroenterología para iOS.
 
 - **Reportar un problema o sugerir una mejora:** [Issues → New issue](https://github.com/jomaperez60/GastroPro-issues/issues/new/choose).
   Los reportes son públicos: **nunca incluya datos de pacientes**.
